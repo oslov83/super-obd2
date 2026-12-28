@@ -1,0 +1,11 @@
+Super OBD 2 - freeware licence
+Copyright (c) 2026 Oslov
+
+You may use this program free of charge and share unmodified copies of it, as long as this file and
+the third-party notices stay with it. You may not sell it or present it as your own work.
+
+Parts made by others are under their own licences, see THIRD_PARTY_NOTICES.txt.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. THE AUTHOR IS NOT
+LIABLE FOR ANY DAMAGE RESULTING FROM ITS USE, INCLUDING CLEARING FAULT CODES, CONNECTING TO A VEHICLE,
+OR DISTRACTION WHILE DRIVING.
