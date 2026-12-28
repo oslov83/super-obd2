@@ -31,7 +31,7 @@ Set it up while parked and do not operate the console while driving. The shift l
 
 ## About
 
-Designed by Oslov and tested on real consoles. The code and parts of the graphics were made with the help of an AI model (Claude).
+Designed by oslov83 and tested on real consoles. The code and parts of the graphics were made with the help of an AI model (Claude).
 
 
 Freeware, see [LICENSE.txt](LICENSE.txt). Libraries and font: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). Not affiliated with Nintendo, Sony or ELM Electronics.
