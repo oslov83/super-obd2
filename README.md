@@ -2,7 +2,7 @@
 
 ![Super OBD 2](docs/img/social.png)
 
-Free OBD-II car diagnostics for **Nintendo DSi / 3DS**, **Sony PSP** and **PS Vita**, over an ELM327 **Wi-Fi** adapter.
+Free OBD-II car diagnostics for **Nintendo DS, DSi, 3DS**, **Sony PSP** and **PS Vita**, over an ELM327 **Wi-Fi** adapter.
 
 **[Website](https://oslov83.github.io/super-obd2/)** · **[Download](https://github.com/oslov83/super-obd2/releases/latest)** · [Report a problem](https://github.com/oslov83/super-obd2/issues)
 
@@ -19,11 +19,11 @@ Free OBD-II car diagnostics for **Nintendo DSi / 3DS**, **Sony PSP** and **PS Vi
 
 | Console | File | Where |
 | --- | --- | --- |
-| DSi / 3DS | `SuperOBD2-DSi.zip` | Copy `SuperOBD2.nds` to the SD card, start it from TWiLight Menu++ |
+| DS / DSi / 3DS | `SuperOBD2-DSi.zip` | Copy `SuperOBD2.nds` to the SD card, start it from TWiLight Menu++ or another launcher |
 | PSP | `SuperOBD2-PSP.zip` | Copy the `SuperOBD2` folder to `PSP/GAME` |
 | PS Vita | `SuperOBD2.vpk` | Install with VitaShell |
 
-The console must already run homebrew. Join the adapter's Wi-Fi in the console settings, turn the ignition on, then SETUP → CONNECT. Usual address: `192.168.0.10`, port `35000`. Bluetooth adapters are not supported, and the PSP cannot join WPA2 networks.
+The console must already run homebrew. Join the adapter's Wi-Fi in the console settings, turn the ignition on, then SETUP → CONNECT. Usual address: `192.168.0.10`, port `35000`. Bluetooth adapters are not supported, and the PSP cannot join WPA2 networks. The original DS and DS Lite need a flashcard and join only open or WEP networks.
 
 ## Safety
 
