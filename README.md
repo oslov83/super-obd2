@@ -33,5 +33,7 @@ Set it up while parked and do not operate the console while driving. The shift l
 
 Designed by oslov83 and tested on real consoles. The code and parts of the graphics were made with the help of an AI model (Claude).
 
+The app is free. If you want to support it:  [Ko-fi](https://ko-fi.com/oslov83)
+
 
 Freeware, see [LICENSE.txt](LICENSE.txt). Libraries and font: [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). Not affiliated with Nintendo, Sony or ELM Electronics.
