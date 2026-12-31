@@ -11,7 +11,8 @@ Free OBD-II car diagnostics for **Nintendo DS, DSi, 3DS**, **Sony PSP** and **PS
 - Reads stored, pending and permanent fault codes with descriptions, freeze frame and counters. Clears codes after asking.
 - Shows live data with a graph, minimum, maximum and average.
 - Gauges screen with an on-console editor, and a shift light.
-- Times 0–100 km/h, 0–60, quarter mile and more; stopwatch with laps.
+- Times 0–100 km/h or 0–60 mph, quarter mile and more; stopwatch with laps.
+- Metric or imperial units, with °C / °F set separately.
 - Saves reports to the memory card.
 - Seven languages, adjustable colours, and a simulator for trying it without a car.
 
